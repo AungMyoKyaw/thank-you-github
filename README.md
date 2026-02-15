@@ -1,3 +1,12 @@
+# Thank You GitHub
+
+> An open letter from the developer community expressing gratitude to GitHub for transforming open source collaboration.
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Contributors](https://img.shields.io/github/contrib-anon/AungMyoKyaw/thank-you-github)](https://github.com/AungMyoKyaw/thank-you-github/graphs/contributors)
+
+---
+
 Dear GitHub,
 
 Before 2007, the way to participate in Open Source was fragmented. Each project
@@ -949,3 +958,29 @@ Signed,
 - Summit Bajracharya ([@summitbaj](https://github.com/summitbaj)), Software Engineer, Kathmandu.
 - geminiyellow ([@geminiyellow](https://github.com/geminiyellow)), Coder, CREATIVISION's UFO, Earth
 - Smajo Husic ([@smajohusic](https://github.com/smajohusic)), Developer, Sempro
+
+---
+
+## Add Your Signature
+
+Want to add your signature to this letter? Check out our [Contributing Guidelines](CONTRIBUTING.md) to learn how.
+
+## Project Structure
+
+```
+thank-you-github/
+  README.md          # This open letter with signatures
+  CONTRIBUTING.md    # How to contribute
+  CODE_OF_CONDUCT.md # Community guidelines
+  LICENSE            # MIT License
+```
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
+
+## Acknowledgments
+
+- All the developers who have signed this letter
+- GitHub for creating an amazing platform for open source
+- The open source community worldwide
